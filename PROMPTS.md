@@ -52,3 +52,9 @@ A log of where the AI (Claude) was wrong or nearly wrong while building this pro
 - No rate limiting on signup and login.
 - No payments: "confirm" just books the seats.
 - The free Render instance sleeps when idle, so the first request after a quiet period can take about a minute.
+
+## A change I made and tested myself
+
+- I changed the hold time from 120 to 60 seconds using the `HOLD_TTL_SECONDS` setting in Render, without touching the code. The page text and the countdown on My bookings changed to 1:00.
+- I let a hold run out without confirming it. The badge changed to Expired and the seats went back to the event, which is the hold-expiry rule working on the live site.
+- I then set it back to 120 so it matches the README.

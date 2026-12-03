@@ -1,9 +1,9 @@
-# Seatlock
+﻿# Seatlock
 
 Booking backend for limited-capacity events (concerts, buses, workshops). Users place short-lived **holds** on seats, then **confirm** them into bookings. The system never sells a seat that does not exist, never books twice when a request is retried, and lets users act only on their own reservations.
 
 - **Stack:** Node.js 20+, Express, PostgreSQL (`pg`), vanilla JS front end (no build step)
-- **Live app:** `<paste your public URL>`
+- **Live app:** `https://seatlock-kbc1.onrender.com`
 - **Tests:** 14 integration tests against a real Postgres, including concurrency tests (`npm test`)
 
 ## How each guarantee is enforced
@@ -111,3 +111,4 @@ public/          the UI (index.html, style.css, app.js)
 tests/           integration + concurrency tests
 scripts/         external load test
 ```
+
